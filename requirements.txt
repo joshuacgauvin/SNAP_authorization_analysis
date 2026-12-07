@@ -1,0 +1,21 @@
+# Python 3.12+ (developed on Python 3.14.6, Windows 11). Install with:
+#   pip install -r requirements.txt
+#   pip install scikit-survival==0.28.0 --no-deps
+# scikit-survival goes on its own because pip can't skip one of its dependencies: ecos has no Windows wheel for
+# Python 3.14 and would need the Microsoft C++ Build Tools to compile. Only scikit-survival's survival SVMs use ecos
+# (models.ipynb uses the random survival forest); the dependencies it does need are listed below.
+pandas==3.0.3
+numpy==2.5.1
+geopandas==1.1.4
+pyogrio==0.13.0
+shapely==2.1.2
+pyproj==3.7.2
+scikit-learn==1.9.0
+scipy==1.18.0
+requests==2.34.2
+pyarrow==25.0.1
+matplotlib==3.11.1
+pyvalhalla==3.9.0  # Valhalla routing engine
+ipykernel==7.3.0
+numexpr==2.14.2  # for scikit-survival
+osqp==1.1.3  # for scikit-survival
